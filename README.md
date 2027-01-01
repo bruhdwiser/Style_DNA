@@ -1,12 +1,11 @@
-# Flashfits AI - Fashion Styling & E-Commerce Platform
+#StyleSense - Fashion Styling & E-Commerce Platform
 
 A production-ready fashion styling and e-commerce platform built with a high-performance **React + Vite** frontend and a **FastAPI (Python)** backend, backed by **Supabase** (Postgres, GoTrue Auth, Storage) and an optional server-side **OpenRouter AI** enhancement layer.
 
 ---
 
 ## 🌟 Architecture & Capabilities
-
-Flashfits AI unifies an end-to-end e-commerce store with an advanced, deterministic fashion styling engine ported from StyleSenseAI:
+Stylesense unifies an end-to-end e-commerce store with an advanced, deterministic fashion styling engine ported from StyleSenseAI:
 
 - **Storefront & Catalog**: Browse curated casual, formal, ethnic, and luxury garments. Filter by category, occasion, formality, and budget with INR price conventions.
 - **Pure Python Styling Engine**: 100% deterministic outfit generation using slot skeletons (e.g. tops + bottoms + layers + shoes, saree + optional jewelry), color harmonies (monochrome, complementary, analogous), occasion rules, and body fit constraints.
